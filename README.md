@@ -2,15 +2,17 @@
 
 [Open FocusFlow](https://joshua12312617.github.io/focusflow/) to run a Pomodoro timer alongside a task list. The app runs in a browser with plain HTML, CSS and JavaScript.
 
+[![A paused focus session with 18 minutes and 7 seconds remaining, alongside the task list and daily progress](docs/focus-session.png)](https://joshua12312617.github.io/focusflow/)
+
 ## Try a one-minute session
 
 1. Add a task and press **Enter**.
 2. Open **Settings**, set **Focus session** to 1 minute and save.
 3. Choose **Start focus**. The browser tab shows the countdown while you work.
 4. When the timer reaches zero, **focus sessions today** increases by one. In **Focus** mode, double-click an unfinished task's title to credit a session to that task.
-5. Choose **Short break** or **Long break** and start the timer again.
+5. Choose **Short break** or **Long break** and press **Start break**. Breaks start manually. Set the focus duration back to 25 minutes in **Settings** when you finish the trial.
 
-The daily counter updates automatically. Task counts are manual, so you can decide which task to credit. Mark a task complete using the circle beside it.
+The daily counter updates automatically when a focus timer finishes. Task counts are manual, so you can decide which task to credit. Mark a task complete using the circle beside it.
 
 ## Timer controls
 
