@@ -1,24 +1,36 @@
 # FocusFlow
 
-A polished, distraction-light Pomodoro timer and task list built with plain HTML, CSS, and JavaScript.
+[Open FocusFlow](https://joshua12312617.github.io/focusflow/) to run a Pomodoro timer alongside a task list. The app runs in a browser with plain HTML, CSS and JavaScript.
 
-## Features
+## Try a one-minute session
 
-- Work, short-break, and long-break sessions with configurable durations
-- Start, pause, reset, and skip controls; visual progress ring and browser title countdown
-- Task list with completion states and session counts
-- Settings and tasks persist locally in the browser
-- Keyboard-friendly controls and responsive layout
-- No frameworks, dependencies, build tools, or server required
+1. Add a task and press **Enter**.
+2. Open **Settings**, set **Focus session** to 1 minute and save.
+3. Choose **Start focus**. The browser tab shows the countdown while you work.
+4. When the timer reaches zero, **focus sessions today** increases by one. In **Focus** mode, double-click an unfinished task's title to credit a session to that task.
+5. Choose **Short break** or **Long break** and start the timer again.
 
-## Run
+The daily counter updates automatically. Task counts are manual, so you can decide which task to credit. Mark a task complete using the circle beside it.
 
-> **Try it live:** <https://joshua12312617.github.io/focusflow/>
+## Timer controls
 
-Open `index.html` directly in a modern browser, or run a local static server:
+| Control | Effect |
+| --- | --- |
+| Start / Pause or `Space` | Toggle the timer when focus is outside inputs, buttons and the settings dialog |
+| Reset | Restore the full duration for the current mode |
+| Skip | Move from focus to a short break, or from either break back to focus, without logging a session |
+| Settings | Change focus (1–90 min), short break (1–30 min) and long break (1–60 min). Defaults are 25, 5 and 15 minutes. |
+
+## Run locally
+
+Open [index.html](index.html) in a modern browser or serve the repository root with Python 3.
 
 ```sh
-python -m http.server 8000
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then visit <http://localhost:8000>. Data is stored in localStorage for that browser.
+Visit <http://127.0.0.1:8000/>. No build or package installation is required.
+
+## What survives a reload?
+
+Tasks, settings and the daily count are stored in `localStorage`. A running countdown ends when you reload or close the page. Use the same browser profile and address to return to your data. The live demo and a local copy have separate storage, and clearing site data removes the saved entries.
